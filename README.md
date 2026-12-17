@@ -10,7 +10,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=1&pause=100000&color=22D3EE&vCenter=true&repeat=false&width=700&height=36&lines=%F0%9F%91%8B+Sobre+m%C3%AD" alt="👋 Sobre mí"/>
 
 Desarrollo aplicaciones web con **React, Next.js y TypeScript**, y trabajo el lado del servidor con **Node.js y Express**.<br>
-Uso la IA en mi día a día con **Claude Code**, **Antigravity** y **Orca**, donde coordino varios agentes a la vez en una o más tareas y proyectos. Eso también me permite adaptarme a otros lenguajes, como me pasó con **Laravel**: me apoyo en la IA para avanzar, siguiendo las reglas y la estructura de cada proyecto. Así sigo reforzando mis bases de arquitectura y buenas prácticas.
+Uso la IA en mi día a día con **Claude Code**, **Antigravity** y **Orca**, donde coordino varios agentes a la vez en una o más tareas y proyectos. Eso también me permite adaptarme a otros lenguajes, como me pasó con **PHP y Laravel**: me apoyo en la IA para avanzar, siguiendo las reglas y la estructura de cada proyecto. Así sigo reforzando mis bases de arquitectura y buenas prácticas.
 
 Participé en proyectos para clientes dentro de un equipo, y sigo creciendo con proyectos propios.<br>
 **Busco mi próximo puesto como desarrollador, remoto o híbrido.**
