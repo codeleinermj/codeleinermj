@@ -41,7 +41,7 @@ Inventario con stock en tiempo real que avisa qué productos se están por agota
 </td>
 <td width="50%" valign="top">
 <sub>🌐 WEB</sub><br>
-<b><a href="https://github.com/codeleinermj/node-apirest-fullstack">API REST Fullstack</a></b><br>
+<b><a href="https://github.com/codeleinermj/node-apirest-fullstack">API REST Fullstack</a></b> · <a href="https://frontend-delta-wine-78.vercel.app">🌐 Ver web</a><br>
 API con login (JWT), permisos por rol y documentación en Swagger, con su frontend.<br>
 <sub>Node.js · Express · TypeScript · Prisma · Next.js</sub><br>
 <sub><i>Aprendí:</i> a armar una API en capas y a proteger endpoints según el rol.</sub>
@@ -50,7 +50,7 @@ API con login (JWT), permisos por rol y documentación en Swagger, con su fronte
 <tr>
 <td width="50%" valign="top">
 <sub>🌐 WEB</sub><br>
-<b>DevTree · <a href="https://github.com/codeleinermj/deploy_devtree_frontend">Frontend</a> · <a href="https://github.com/codeleinermj/deploy_devtree_backend">Backend</a></b><br>
+<b>DevTree · <a href="https://github.com/codeleinermj/deploy_devtree_frontend">Frontend</a> · <a href="https://github.com/codeleinermj/deploy_devtree_backend">Backend</a></b> · <a href="https://projectdevtree.netlify.app/">🌐 Ver web</a><br>
 Red social tipo “link en la bio”: cada usuario arma su página con sus redes.<br>
 <sub>React · TypeScript · Express</sub><br>
 <sub><i>Aprendí:</i> a desplegar frontend y backend por separado y conectarlos.</sub>
